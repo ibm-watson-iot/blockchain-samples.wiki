@@ -21,8 +21,8 @@ Trade Lane Contract
 This environment should be used for additional exploration, as part of the
 IoT Blockchain Getting Started exercise.
 
-```
 Trade Lane Contract Version 4.0
+```
 Property       Value
 api_host       5a4d1afb-63aa-4c1e-bdbe-9daf22b7f36b_vp1-api.blockchain.ibm.com
 api_port       80
