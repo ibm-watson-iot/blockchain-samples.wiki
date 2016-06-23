@@ -1,7 +1,9 @@
 Here's an example on how to deploy the trade lane sample contract to your IBM Blockchain instance in Bluemix:
 
 Send a POST request to your peer with the payload below.
+
 Example: POST http://ABCD_vp1-api.blockchain.ibm.com:80/chaincode
+
 Payload:
 ```
 {
