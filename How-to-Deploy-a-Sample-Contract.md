@@ -16,11 +16,11 @@ Payload:
     "params": {
         "type": 1,
         "chaincodeID":{
-              "path": "https://github.com/ibm-watson-iot/blockchain-samples/trade_lane_contract_hyperledger"
+              "path": "https://github.com/ibm-watson-iot/blockchain-samples/contracts/advanced/iot_sample_contract.0.6"
         },
         "ctorMsg": {
             "function":"init",
-            "args":["{\"version\":\"4.0\",\"nickname\":\"trade_lane_contract_hyperledger\"}"]
+            "args":["{\"version\":\"1.0\",\"nickname\":\"iot_sample_contract.0.6\"}"]
         },
         "secureContext": "dashboarduser_type0_0000011111"
     },
@@ -34,7 +34,7 @@ Payload:
   "jsonrpc": "2.0",
   "result": {
     "status": "OK",
-    "message": "6a76bca9c20ee5418e339484686189cdc5830aca8eff4e1039b4137281da821a08bd0efa0c1f7f2fcb457e95cfca54fce8fb345bd9d72fb3e5b35d590b127a06"
+    "message": "760e65787b39fb95866437943d264da8c7f730c2355cbbd9dd4eec8c59ea089dcada97c06cc01876507e7b02d247a2f1989c9e84dbfb065fb3b376514b770012"
   },
   "id": 1234
 }
