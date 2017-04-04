@@ -48,11 +48,11 @@ curl -X POST -H "Accept: application/json" -H "Content-Type: application/json" -
     "params": {
         "type": 1,
         "chaincodeID":{
-              "path": "https://github.com/ibm-watson-iot/blockchain-samples/trade_lane_contract_hyperledger"
+              "path": "https://github.com/ibm-watson-iot/blockchain-samples/contracts/advanced/iot_sample_contract.0.6"
         },
         "ctorMsg": {
             "function":"init",
-            "args":["{\"version\":\"4.0\",\"nickname\":\"trade_lane_contract_hyperledger\"}"]
+            "args":["{\"version\":\"1.0\",\"nickname\":\"iot_sample_contract.0.6\"}"]
         },
         "secureContext": "dashboarduser_type0_0000011111"
     },
